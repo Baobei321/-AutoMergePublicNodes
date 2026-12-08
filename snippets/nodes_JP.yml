@@ -11,15 +11,11 @@ proxies:
   port: 80
   server: 84.247.155.196
   type: ss
-- alterId: '0'
-  cipher: auto
-  name: 🇯🇵JP_1|3.8MB/s
-  network: tcp
+- name: '🇯🇵 日本 | JPN #5'
+  password: G56238Q0EQESm3j5LFzql2DR
   port: 443
-  server: 116.206.92.180
-  skip-cert-verify: false
-  tls: false
-  type: vmess
+  server: starlink-jp7.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
   udp: true
-  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
-  xudp: true

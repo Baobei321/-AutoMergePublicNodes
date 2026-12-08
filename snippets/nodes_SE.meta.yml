@@ -10,9 +10,55 @@ proxies:
   tls: true
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: 🇸🇪SE_1|2.9MB/s
+- cipher: aes-256-gcm
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 138.199.55.243
+  type: ss
+- name: 🇸🇪SE_1|1.6MB/s
   port: 443
   server: 149.50.216.65
   skip-cert-verify: true
   tls: true
   type: http
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+  name: '🇸🇪 瑞典 | SWE #1'
+  network: xhttp
+  port: 443
+  server: url.valuenethealth.ir
+  servername: sni.valuenethealth.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: e2503076-9efb-dc26-58ab-015174650b25
+  xhttp-opts:
+    host: zormqavel.global.ssl.fastly.net
+    mode: auto
+    path: /
+    x-padding-bytes: 32-256
+- alpn:
+  - h3
+  auth: 3ixaw517cxml1y9v
+  name: 🇸🇪 瑞典 | SWE 3
+  obfs: salamander
+  obfs-password: t0tpyz7sj9bctabn
+  password: 3ixaw517cxml1y9v
+  port: 31501
+  server: credit.last-man-app.tokenized.name
+  skip-cert-verify: true
+  sni: credit.last-man-app.tokenized.name
+  type: hysteria2
+- name: '🇸🇪 瑞典 | SWE #3'
+  obfs: salamander
+  obfs-password: salamander
+  password: 3ixaw517cxml1y9v
+  port: 31501
+  server: credit.last-man-app.tokenized.name
+  skip-cert-verify: true
+  sni: credit.last-man-app.tokenized.name
+  tls: false
+  type: hysteria2

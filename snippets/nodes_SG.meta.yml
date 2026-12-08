@@ -1,26 +1,5 @@
 proxies:
-- name: 🇸🇬239378 | ⚡️Telegram = t.me/S...
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  port: 443
-  server: 13.212.215.138
-  sni: vpn-sg-001.fastervpn.world
-  tls: false
-  type: hysteria2
-- name: 🇸🇬239376 | ⚡️Telegram = t.me/S...
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  port: 443
-  server: 13.212.58.68
-  sni: vpn-sg-001.fastervpn.world
-  tls: false
-  type: hysteria2
-- name: 🇸🇬239377 | ⚡️Telegram = t.me/S...
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  port: 443
-  server: 18.143.172.78
-  sni: vpn-sg-001.fastervpn.world
-  tls: false
-  type: hysteria2
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
   network: ws
   port: 8080
   server: www.gov.se
@@ -31,6 +10,18 @@ proxies:
   ws-opts:
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+    path: /
+- name: 🇸🇬[www.v2nodes.com] vless-SG-2...
+  network: ws
+  port: 8080
+  server: 104.26.13.31
+  servername: ip.sb
+  tls: false
+  type: vless
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  ws-opts:
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
     path: /
 - name: '🏳[www.v2nodes.com] vless- #1'
   network: ws
@@ -44,18 +35,17 @@ proxies:
     headers:
       Host: kozel.cc.cd
     path: /118.151.222.66=17317fp=chromefp=chrome
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
   network: ws
-  port: 8080
-  server: 104.26.13.31
-  servername: ip.sb
+  port: 2052
+  server: 104.18.109.147
   tls: false
   type: vless
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
   ws-opts:
     headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-    path: /
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+    path: /Telegram-XV2ry2?ed=2048
 - client-fingerprint: chrome
   name: 🇸🇬[www.v2nodes.com] vless-SG-1...
   network: ws
@@ -97,17 +87,6 @@ proxies:
     headers:
       Host: rAyAn-007.mAxImA.DpDnS.OrG
     path: /
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  network: ws
-  port: 2052
-  server: 104.18.109.147
-  tls: false
-  type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
 - cipher: aes-256-gcm
   name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -150,71 +129,84 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: 🇸🇬 新加坡|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+- name: '🇸🇬 新加坡 | SGP #1'
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
   port: 443
-  server: sg001.fjolskylduoryggisverndar.com
+  server: starlink-sg7.6send.com
   skip-cert-verify: true
-  sni: sg001.fjolskylduoryggisverndar.com
-  type: anytls
+  sni: www.cloudflare.com
+  type: trojan
   udp: true
-- name: 🇸🇬SG_1|2.8MB/s
-  password: 8ajed28p064z
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_e2492c71-zone-isp_proxy1-ip-72.56.137.53
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #1'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 13.214.208.169
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #3'
+  name: '🇸🇬 新加坡 | SGP #2'
   network: ws
+  packet-encoding: xudp
   port: 443
-  server: 165.22.99.110
-  servername: proxytunnel-3uq.pages.dev
+  server: 47.84.59.83
+  servername: senflarelink-node-8f0f7s.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   ws-opts:
     headers:
-      Host: proxytunnel-3uq.pages.dev
+      Host: senflarelink-node-8f0f7s.pages.dev
     path: /
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #4'
-  network: ws
+- name: '🇸🇬 新加坡 | SGP #3'
+  password: G56238Q0EQESm3j5LFzql2DR
   port: 443
-  server: 167.71.203.125
-  servername: proxytunnel-3uq.pages.dev
-  tls: true
-  type: vless
+  server: starlink-sg7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
   udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  ws-opts:
-    headers:
-      Host: proxytunnel-3uq.pages.dev
-    path: /
+- name: '🇸🇬 新加坡 | SGP #4'
+  password: G56238Q0EQESm3j5LFzql2DR
+  port: 443
+  server: starlink-sg8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
 - client-fingerprint: chrome
   name: '🇸🇬 新加坡 | SGP #5'
   network: ws
-  port: 443
-  server: 178.128.125.110
-  servername: proxytunnel-3uq.pages.dev
+  port: 8443
+  server: 104.18.33.58
+  servername: iok.yunn.me
   tls: true
   type: vless
   udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
   ws-opts:
     headers:
-      Host: proxytunnel-3uq.pages.dev
-    path: /
+      Host: iok.yunn.me
+    path: /show/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #6'
+  network: ws
+  port: 8443
+  server: 104.18.35.152
+  servername: iok.yunn.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: iok.yunn.me
+    path: /site/archive/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #7'
+  network: ws
+  port: 2087
+  server: 172.64.154.220
+  servername: iok.yunn.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: iok.yunn.me
+    path: /doujin/proxyip=ProxyIP.US.CMLiussss.net?ed=2560

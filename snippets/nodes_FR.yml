@@ -35,10 +35,11 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
-- name: 🇫🇷[www.v2nodes.com] trojan-FR-...
-  password: 5GLNLmNZFM
-  port: 2083
-  server: 159.194.246.98
-  skip-cert-verify: false
-  sni: 159.194.246.98
+- name: '🇫🇷 法国 | FRA #1'
+  password: fozIZtH5Plx3_baKO2REFvHq
+  port: 443
+  server: starlink-fr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
   type: trojan
+  udp: true

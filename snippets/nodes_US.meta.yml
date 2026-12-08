@@ -30,6 +30,12 @@ proxies:
   tls: true
   type: vless
   uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸[www.v2nodes.com] ss-US-1620...
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  port: 42878
+  server: 23.230.52.119
+  type: ss
 - name: 🇺🇸[www.v2nodes.com] trojan-US-...
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -42,40 +48,161 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- name: 🇺🇸US_5|1.8MB/s
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_1|1.0MB/s
+  password: dongtaiwang.com
+  port: 11008
+  server: 38.6.222.132
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+- auth: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
+  down: ''
+  fingerprint: ''
+  name: '🇺🇸 美国 | USA #3'
+  obfs: ''
+  obfs-password: ''
+  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
   port: 443
-  server: us014.fjolskylduoryggisverndar.com
+  server: 84.32.54.215
   skip-cert-verify: true
-  sni: us014.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 🇺🇸 美国|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us010.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: us010.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #10'
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: true
+  sni: hy-us-102-154.w-mebel.pro
   tls: false
-  type: vmess
+  type: hysteria2
+  up: ''
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #1'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.168.152.26
+  servername: senflarelink-node-7mofj4.pages.dev
+  tls: true
+  type: vless
   udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-7mofj4.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #2'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.19.58.37
+  servername: senflarelink-node-npq9cm.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-npq9cm.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #4'
+  network: ws
+  port: 2053
+  server: 104.19.46.173
+  servername: iok.yunn.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: iok.yunn.me
+    path: /event/discount/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+- name: '🇺🇸 美国 | USA #5'
+  password: fozIZtH5Plx3_baKO2REFvHq
+  port: 443
+  server: starlink-us9.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #6'
+  network: ws
+  port: 2096
+  server: 162.159.236.25
+  servername: iok.yunn.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: iok.yunn.me
+    path: /seller/lib/class/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+- name: '🇺🇸 美国 | USA #7'
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  port: 443
+  server: starlink-us10.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: '🇺🇸 美国 | USA #8'
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  port: 443
+  server: starlink-us9.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: '🇺🇸 美国 | USA #9'
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  port: 443
+  server: starlink-jp2.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #10'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.17.158.168
+  servername: senflarelink-node-7mofj4.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-7mofj4.pages.dev
+    path: /
+- name: '🇺🇸 美国 | USA #11'
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  port: 443
+  server: starlink-us7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #12'
+  network: ws
+  port: 443
+  server: 104.19.35.223
+  servername: iok.yunn.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: iok.yunn.me
+    path: /doujin/episodes/dh/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
 - alterId: 0
   cipher: auto
   http-opts:
@@ -85,7 +212,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #11'
+  name: '🇺🇸 美国 | USA #13'
   network: http
   port: 52080
   server: 172.245.106.236
@@ -94,215 +221,46 @@ proxies:
   type: vmess
   udp: true
   uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_4|1.2MB/s
-  password: dongtaiwang.com
-  port: 20022
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-- name: 🇺🇸US_6|2.0MB/s
-  port: 443
-  server: 68.235.56.51
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_7|3.2MB/s
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_8|2.8MB/s
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-- fingerprint: ''
-  name: 🇺🇸US_10|1.7MB/s
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-  username: 0324fbc29561
-- name: 🇺🇸US_11|2.1MB/s
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  skip-cert-verify: true
-  type: socks5
-  username: JzufiJ62
-- down: ''
-  fingerprint: ''
-  name: 🇺🇸US_12|3.5MB/s
-  obfs: ''
-  obfs-password: ''
-  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
-  port: 443
-  server: 84.32.54.215
-  skip-cert-verify: false
-  sni: hy-us-102-154.w-mebel.pro
-  type: hysteria2
-  up: ''
-- name: 🇺🇸US_13|4.0MB/s
-  network: ws
-  port: 2095
-  server: cloudflare-dns.com
-  type: vless
-  udp: true
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  ws-opts:
-    headers:
-      Host: openapi.letmeshow.dpdns.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.106 Safari/537.36
-    path: /
-  xudp: true
-- name: 🇺🇸US_15|1.5MB/s
-  password: vq3kipkntxv7
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-158.46.212.215
-- name: 🇺🇸US_16|1.4MB/s
-  password: bpgraj9z921o
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-158.46.198.73
-- name: 🇺🇸US_17|1.1MB/s
-  password: 8ad5eunh3y35
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-64.49.174.162
-- name: 🇺🇸US_18|1.3MB/s
-  password: mrlo2mp61vrn
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-31.204.16.249
-- auth: 41edb44c8e
-  name: '🇷🇺 俄罗斯 | RUS #1'
-  password: 41edb44c8e
-  port: 11592
-  server: 103.88.243.142
-  skip-cert-verify: true
-  sni: srv-17e124.21freedom.net
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #1'
-  network: ws
+  name: '🇺🇸 美国 | USA #14'
+  network: xhttp
   port: 443
-  server: 104.194.79.122
-  servername: proxytunnel-3uq.pages.dev
+  server: ru1.meowcat.me
+  servername: ru1.meowcat.me
   tls: true
   type: vless
   udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  ws-opts:
-    headers:
-      Host: proxytunnel-3uq.pages.dev
-    path: /
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    path: /3d1dff6cb6b2
 - client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #2'
+  name: '🇺🇸 美国 | USA #15'
   network: ws
+  packet-encoding: xudp
   port: 443
-  server: 117.55.231.208
-  servername: proxytunnel-3uq.pages.dev
+  server: 104.19.56.65
+  servername: senflarelink-node-wvu0gh.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   ws-opts:
     headers:
-      Host: proxytunnel-3uq.pages.dev
+      Host: senflarelink-node-wvu0gh.pages.dev
     path: /
-- client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #5'
-  network: ws
+- name: '🇺🇸 美国 | USA #16'
+  password: G56238Q0EQESm3j5LFzql2DR
   port: 443
-  server: 43.174.195.1
-  servername: proxytunnel-3uq.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  ws-opts:
-    headers:
-      Host: proxytunnel-3uq.pages.dev
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #6'
-  network: ws
-  port: 443
-  server: qqqqqqq.33-02.kdns.fr
-  servername: qqqqqqq.33-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  ws-opts:
-    headers:
-      Host: qqqqqqq.33-02.kdns.fr
-    path: /WszDPCAg5aSGUcUART0iRzqa
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #7'
-  network: ws
-  port: 2083
-  server: 3x.peanutblog.de5.net
-  servername: 3x.peanutblog.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: a81f80c6-b66a-475d-b7c2-bf6b959e8b91
-  ws-opts:
-    headers:
-      Host: 3x.peanutblog.de5.net
-    path: /kjaiefjnamkc
-- name: 🇺🇸 美国 | USA 9
-  network: ws
-  password: d0298536-d670-4045-bbb1-ddd5ea68683e
-  port: 443
-  server: 104.26.7.37
+  server: starlink-us7.6send.com
   skip-cert-verify: true
-  sni: azadnet-4tt.pages.dev
+  sni: www.cloudflare.com
   type: trojan
   udp: true
-  ws-opts:
-    headers:
-      Host: azadnet-4tt.pages.dev
-    path: /azadnet-4tt.pages.dev/?ed=2560&PROT_TYPE=trojan
-- name: '🇺🇸 美国 | USA #9'
-  password: d0298536-d670-4045-bbb1-ddd5ea68683e
+- name: US_speednode_0027
   port: 443
-  server: 104.26.7.37
+  server: 172.64.69.89
   skip-cert-verify: true
-  sni: azadnet-4tt.pages.dev
-  type: trojan
+  tls: true
+  type: http
+  udp: true
