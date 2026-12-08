@@ -17,19 +17,3 @@ proxies:
   port: 19999
   server: 79.127.184.104
   type: ss
-- name: '🇨🇭 瑞士 | CHE #1'
-  password: G56238Q0EQESm3j5LFzql2DR
-  port: 443
-  server: starlink-ch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇨🇭 瑞士 | CHE #2'
-  password: 224KGDpajJ8B4SYqxtC-lfh2
-  port: 443
-  server: starlink-ch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
