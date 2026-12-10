@@ -1,15 +1,6 @@
 proxies:
-- name: 'Channel : @Daily_Configs'
-  obfs: salamander
-  obfs-password: s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv
-  password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B
-  port: 8444
-  server: 82.27.2.201
-  sni: n-eu-oidh.amberfieldtech.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
-  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   network: ws
   port: 443
   server: 164.92.228.56
@@ -21,17 +12,6 @@ proxies:
     headers:
       Host: senflarelink-node-pjmtc3.pages.dev
     path: /
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
-  network: grpc
-  port: 443
-  server: 179.254.166.7
-  servername: slotsecondary.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
@@ -43,18 +23,7 @@ proxies:
   tls: true
   type: vless
   uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
-  network: grpc
-  port: 443
-  server: 179.254.166.8
-  servername: rankbackoff.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   port: 49313
   server: 159.195.207.238
   tls: false
@@ -72,17 +41,12 @@ proxies:
       Host: ov-germany1.09vpn.com
     path: /vless/
 - cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
+  name: '🇩🇪 德国 | DEU #3'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.149.88
   type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1247...
-  password: RexnBgU7EV5ADxG
-  port: 7001
-  server: 213.202.208.199
-  type: ss
+  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-4959...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -95,73 +59,144 @@ proxies:
   server: sclass-c2.catcat321.com
   sni: hk.catxstar.com
   type: trojan
-- name: 🇩🇪 德国|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #2'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: de004.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: de004.fjolskylduoryggisverndar.com
-  type: anytls
+  server: 47.254.148.169
+  type: ss
   udp: true
-- name: 🇩🇪DE_1|1.1MB/s
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_2|3.1MB/s
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.237.186.144
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_3|1.4MB/s
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 34.245.102.218
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_4|1.2MB/s
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 54.247.235.173
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_5|2.5MB/s
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 54.75.87.213
+  type: ss
+  udp: true
+- encryption: none
+  name: 🇩🇪DE_7|2.8MB/s
+  network: ws
+  port: 80
+  server: 104.27.110.37
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  type: vless
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  ws-opts:
+    headers:
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/48.0.2564.109 Safari/537.36
+    path: /api/ws
+  xudp: true
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_9|3.2MB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #3'
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  encryption: none
+  name: 🇩🇪DE_11|2.0MB/s
   network: ws
   port: 443
-  server: saas.sin.fan
-  servername: v1n6.11676767.xyz
+  server: 172.67.67.89
+  servername: 1.proxy2.us.ci.
   tls: true
   type: vless
   udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
   ws-opts:
     headers:
-      Host: v1n6.11676767.xyz
-    path: /documents/document/ad
-- client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #5'
-  network: xhttp
-  port: 8010
-  server: 31.76.30.253
-  servername: fi2.detectivegame.world
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  xhttp-opts:
-    host: fi2.detectivegame.world
-    mode: auto
-    path: /xh
+      Host: 1.proxy2.us.ci.
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/67.0.3396.99 Safari/537.36
+    path: /?ed=2560
+  xudp: true
 - client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #6'
-  network: tcp
-  port: 443
-  server: static.9.212.245.188.clients.your-server.de
-  servername: static.9.212.245.188.clients.your-server.de
+  name: 🇩🇪DE_12|1.2MB/s
+  network: ws
+  port: 8443
+  server: 162.159.160.34
+  servername: senflarelink-node-wj1gsa.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 02232470-5937-4c7c-afc9-b028fd4f5f2d
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
   ws-opts:
     headers:
-      Host: static.9.212.245.188.clients.your-server.de
-    path: /
-- encryption: mlkem768x25519plus.native.0rtt.xjO5lir0vybEg8T7UJ5rwJJygMeRcfDAqC9Pp3C0WCg
-  name: '🇩🇪 德国 | DEU #7'
-  network: tcp
-  port: 48544
-  server: 91.98.97.161
-  tls: false
+      Host: senflarelink-node-wj1gsa.pages.dev
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.7
+        (KHTML, like Gecko) Chrome/7.0.517.44 Safari/534.7
+    path: /flow=fp=chrome
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_14|2.9MB/s
+  network: ws
+  port: 8443
+  server: 172.66.208.90
+  servername: senflarelink-node-wj1gsa.pages.dev
+  tls: true
   type: vless
   udp: true
-  uuid: edc2eab1-0fd6-4d8c-948e-37a4348ee2e4
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
   ws-opts:
-    path: /
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /flow=fp=chrome
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_15|3.7MB/s
+  network: ws
+  port: 443
+  server: quiz.int.vidio.com.ex33r.eu.cc
+  servername: quiz.int.vidio.com.ex33r.eu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 63ec2a82-e47c-4782-a89e-9aca2baf17ef
+  ws-opts:
+    headers:
+      Host: quiz.int.vidio.com.ex33r.eu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.110 Safari/537.36
+    path: /id-pusat
+  xudp: true
 - name: DE_speednode_0003
   password: None
   port: 443
