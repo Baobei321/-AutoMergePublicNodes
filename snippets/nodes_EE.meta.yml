@@ -3,7 +3,7 @@ proxies:
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: '🇪🇪 爱沙尼亚 | EST #2'
+  name: 🇪🇪 爱沙尼亚 | EST
   network: xhttp
   port: 8443
   server: 132.243.65.220
