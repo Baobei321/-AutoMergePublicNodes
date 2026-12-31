@@ -17,20 +17,7 @@ proxies:
   sni: us3.lumacache.com
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
-  name: 🇺🇸[www.v2nodes.com] vless-US-1...
-  network: ws
-  port: 443
-  server: 217.12.207.246
-  servername: shazam.wbciran.com
-  tls: true
-  type: vless
-  uuid: b538377e-c372-414d-bd02-becfed21852f
-  ws-opts:
-    headers:
-      Host: shazam.wbciran.com
-    path: /u7HtaBd
-- name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+- name: 🇺🇸[www.v2nodes.com] vless-US-1...
   network: ws
   port: 52709
   server: 129.146.20.52
@@ -69,6 +56,12 @@ proxies:
   name: '🇺🇸[www.v2nodes.com] ss-US-1627... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 216.106.176.112
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇺🇸[www.v2nodes.com] ss-US-1627... #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 188.208.49.18
   type: ss
 - cipher: aes-256-gcm
@@ -99,7 +92,7 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- name: 🇺🇸US_1|1019KB/s|K001-260618
+- name: 🇺🇸US_1|2.6MB/s|K001-260618
   port: 443
   server: 167.88.60.242
   skip-cert-verify: true
@@ -108,12 +101,60 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇺🇸US_3|2.4MB/s
-  port: 9443
-  server: 154.47.25.78
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸US_2|1.2MB/s
+  port: 35678
+  server: 204.202.24.22
   skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '100'
+  name: 🇺🇸US_3|1011KB/s
+  port: 35678
+  protocol: udp
+  server: 204.202.24.20
+  skip-cert-verify: true
+  type: hysteria
+  up: '100'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸US_4|1.0MB/s
+  password: dongtaiwang.com
+  port: 35678
+  server: 204.202.24.21
+  servername: www.bing.com
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- name: 🇺🇸US_5|3.0MB/s
+  password: 1b609740-eec2-11ef-8543-f23c93136cb3
+  port: 443
+  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
   tls: true
   type: http
+  username: 1b609740-eec2-11ef-8543-f23c93136cb3
+- name: 🇺🇸US_6|3.1MB/s
+  password: 1b609740-eec2-11ef-8543-f23c93136cb3
+  port: 5443
+  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  tls: true
+  type: http
+  username: 1b609740-eec2-11ef-8543-f23c93136cb3
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -127,6 +168,19 @@ proxies:
   type: hysteria
   udp: true
   up: 11
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 2
+  port: 35678
+  protocol: udp
+  server: 204.202.24.21
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 20
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -261,6 +315,13 @@ proxies:
 - name: US_speednode_0170
   port: 443
   server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0179
+  port: 443
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http

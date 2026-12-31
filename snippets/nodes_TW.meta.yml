@@ -24,12 +24,11 @@ proxies:
     headers:
       Host: zephyr-tw1.bpca2026.top
     path: '%2Fimages'
-- name: 🇹🇼TW_2|2.4MB/s
+- name: 🇹🇼TW_1|2.1MB/s
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
   server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
   tls: true
   type: http
+  udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
