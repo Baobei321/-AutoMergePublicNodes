@@ -1,5 +1,5 @@
 proxies:
-- name: 🇹🇼TW_1|2.5MB/s
+- name: 🇹🇼 台湾2|@ripaojiedian
   network: ws
   password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
   port: 443
