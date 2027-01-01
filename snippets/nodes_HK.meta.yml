@@ -14,9 +14,25 @@ proxies:
     headers:
       Host: tool.toolfable.com
     path: /70079ed6b1a3
-- cipher: chacha20-ietf-poly1305
+- cipher: aes-256-gcm
   name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  port: 3443
-  server: 38.207.142.92
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
   type: ss
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇭🇰HK_1|1.0MB/s
+  network: xhttp
+  port: 8443
+  server: api24-normal-alisg.tiktokv.com
+  servername: hktk.210z.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1d0e8e53-6999-4752-ac21-c0c54ff5bc09
+  xhttp-opts:
+    host: hktk.210z.dev
+    mode: auto
+    path: /tiktok
+  xudp: true

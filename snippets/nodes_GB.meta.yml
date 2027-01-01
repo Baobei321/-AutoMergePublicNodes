@@ -59,19 +59,7 @@ proxies:
   name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.190.64
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 38.114.120.191
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
-  password: n87cM0Lv7Y3T
-  port: 443
-  server: 66.163.117.245
   type: ss
 - cipher: aes-256-gcm
   name: 🇬🇧[www.v2nodes.com] ss-GB-1615...
@@ -82,10 +70,11 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #6'
+  encryption: none
+  name: 🇬🇧GB_1|1.1MB/s
   network: xhttp
   port: 443
-  server: 18.239.83.186
+  server: 18.239.83.176
   servername: uk.marzex-special.sbs
   tls: true
   type: vless
@@ -95,60 +84,24 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
     path: /
-- name: SE_speednode_0124
-  port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇬🇧GB_3|2.1MB/s
-  network: xhttp
-  port: 18443
-  server: yc-usa.usel.pro
-  servername: yc-origin-usa.usel.pro
-  tls: true
-  type: vless
-  udp: true
-  uuid: 45539bdd-e3d4-4104-b9f1-e46019c91615
-  xhttp-opts:
-    host: yc-origin-usa.usel.pro
-    mode: packet-up
-    no-grpc-header: true
-    path: /media/library/objects/
-    sc-max-each-post-bytes: 3000000
-    seq-key: chunk_id
-    seq-placement: query
-    session-key: auth
-    session-length: 16-32
-    session-placement: query
-    uplink-data-placement: body
-    uplink-http-method: GET
-    x-padding-bytes: 50-150
-    x-padding-header: X-Padding
-    x-padding-key: x_padding
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: header
   xudp: true
-- client-fingerprint: chrome
-  name: 🇬🇧GB_4|3.5MB/s
-  network: ws
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇬🇧GB_2|1.4MB/s
+  network: xhttp
   port: 443
-  server: 87.106.65.110
-  servername: vp58.cc.cd
+  server: 18.239.83.5
+  servername: uk.marzex-special.sbs
   tls: true
   type: vless
   udp: true
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  ws-opts:
-    headers:
-      Host: vp58.cc.cd
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: ''
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
   xudp: true
 - alpn:
   - h3
@@ -217,6 +170,22 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
+  name: '🇬🇧 英国 | GBR #6'
+  network: xhttp
+  port: 443
+  server: 18.239.83.186
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+- alpn:
+  - h3
+  client-fingerprint: chrome
   name: '🇬🇧 英国 | GBR #7'
   network: xhttp
   port: 443
@@ -265,11 +234,3 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
     path: /
-- name: GB_speednode_0028
-  password: -D3s0GRfhYcd9Z4vaBy04ina
-  port: 62000
-  server: 87.83.236.186
-  tls: false
-  type: socks5
-  udp: true
-  username: ks8783236c597

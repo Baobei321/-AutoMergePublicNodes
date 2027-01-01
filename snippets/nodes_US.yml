@@ -3,7 +3,7 @@ proxies:
   name: 🇺🇸[www.v2nodes.com] ss-US-1627...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.88.63.29
+  server: 185.116.173.9
   type: ss
 - cipher: aes-256-gcm
   name: '🇺🇸[www.v2nodes.com] ss-US-1627... #1'
@@ -79,29 +79,15 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国 | USA 15
-  port: 11371
-  server: 45.43.192.24
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #10'
-  network: tcp
-  port: 11371
-  server: 45.43.192.24
-  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  name: 🇺🇸US_3|3.2MB/s
+  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
+  port: 443
+  server: 216.167.38.175
   skip-cert-verify: false
-  tls: true
-  type: vmess
+  sni: 216-167-38-175.sslip.io
+  type: trojan
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - cipher: chacha20-ietf-poly1305
   name: '🇺🇸 美国 | USA #2'
   password: FNuzbnTqlBbkSstQ
@@ -156,6 +142,16 @@ proxies:
     headers:
       Host: rn.cc1209.sryze.cc
     path: /vmess-argo
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 15
+  port: 11371
+  server: 45.43.192.24
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
   - ''
   alterId: 0
@@ -187,6 +183,15 @@ proxies:
   network: tcp
   port: 1270
   server: 38.91.100.217
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #10'
+  network: tcp
+  port: 11371
+  server: 45.43.192.24
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
