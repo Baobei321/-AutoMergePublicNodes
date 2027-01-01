@@ -1,12 +1,12 @@
 proxies:
-- name: 'Telegram@vpnjey #16'
+- name: 🇩🇪254894 | ⚡️Telegram = t.me/S...
   obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: vpnjeY
-  port: 36264
-  server: 179.61.138.145
+  obfs-password: DuyU1j1JaA426Xyo3yowNl1BWmghYQC2
+  password: 582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe
+  port: 31443
+  server: 172.104.203.43
   skip-cert-verify: true
-  sni: de2.jey.cc.cd
+  sni: api.push.apple.com
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
@@ -69,167 +69,87 @@ proxies:
   port: 19999
   server: 82.153.62.18
   type: ss
-- name: 🇩🇪 德国2|@ripaojiedian
-  network: tcp
-  port: 2080
-  server: 2a01:4f8:1c1b:1635::1
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: e2532983-7b0e-4210-d4a3-0c1984648fec
-- name: 🇩🇪DE_1|1.1MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: 🇩🇪DE_2|1.3MB/s|K001-260618
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #1'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.184.48
+- cipher: aes-256-gcm
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.145
   type: ss
-  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #3'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  name: 德国2|@ripaojiedian
+  password: c/bwraFtXztWMXYr2+1fnF6F3sfTZSITFRjMt7P1upY=
   port: 443
-  server: 47.87.185.104
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #4'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.181.176
+  server: 34.247.66.20
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #5'
-  network: xhttp
+  name: 🇩🇪DE_1|4.1MB/s
+  network: ws
+  password: 0c075281-23c1-4e73-b52f-86e6991a537c
   port: 8443
-  server: 84.21.189.167
-  servername: de3.relaysurf.icu
-  tls: true
-  type: vless
+  server: 171.22.114.64
+  skip-cert-verify: false
+  sni: k5acb.jtpy.bwj.8g.edush.ccwu.cc
+  type: trojan
   udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /pg/li8571-f86256e9bb5299f2
+- client-fingerprint: chrome
+  name: 🇩🇪DE_2|3.8MB/s
+  network: ws
+  password: 0c075281-23c1-4e73-b52f-86e6991a537c
+  port: 8443
+  server: 178.105.105.182
+  skip-cert-verify: false
+  sni: k5acb.jtpy.bwj.8g.edush.ccwu.cc
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /pg/li8571-f86256e9bb5299f2
 - alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 7
-  port: 443
-  server: 188.40.20.154
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: e265efc4-9000-4167-9641-151bf3876f2d
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #9'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.184.200
-  type: ss
-  udp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #11'
-  network: xhttp
-  port: 443
-  server: img.lumenassets.top
-  servername: img.lumenassets.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: ce93f248-c943-497e-800d-670bdaf40366
-  xhttp-opts:
-    host: img.lumenassets.top
-    mode: auto
-    path: /assets/e23e6cf04eeeefcc
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #12'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.245.174.186
-  type: ss
-  udp: true
-- alpn:
-  - h2
   - http/1.1
   client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #13'
-  network: xhttp
-  port: 8443
-  server: 31.77.248.237
-  servername: fi1.relaysurf.icu
+  encryption: none
+  name: 🇩🇪DE_3|2.0MB/s
+  network: ws
+  port: 443
+  server: 188.114.96.1
+  servername: cdn-waw.edgeptr.org
   tls: true
   type: vless
   udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
+  uuid: 55240d8d-5891-4d84-882d-394e14b51b85
+  ws-opts:
     headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: '🇩🇪 德国 | DEU #14'
-  network: http
-  port: 80
-  server: grs2.camellora1.ir
-  tls: false
+      Host: cdn-waw.edgeptr.org
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/50.0.2661.102 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_4|3.0MB/s
+  network: ws
+  port: 443
+  server: 5.45.103.67
+  servername: 80wpx.8who.e02.0l.edui.bbroot.com
+  tls: true
   type: vless
   udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #15'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.130.164
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #17'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.51.189
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #18'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.179.3
-  type: ss
-  udp: true
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: 80wpx.8who.e02.0l.edui.bbroot.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /pg/li8571-f86256e9bb5299f2
+  xudp: true
 - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
   http-opts:
     headers:
@@ -238,30 +158,16 @@ proxies:
     method: GET
     path:
     - /api/v1/stream
-  name: '🇩🇪 德国 | DEU #19'
+  name: 🇩🇪DE_5|1.6MB/s
   network: http
+  packet-encoding: none
   port: 80
   server: grs3.camellora1.ir
+  servername: grs3.camellora1.ir
   tls: false
   type: vless
   udp: true
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #7'
-  network: tcp
-  port: 443
-  server: 188.40.20.154
-  tls: false
-  type: vmess
-  uuid: e265efc4-9000-4167-9641-151bf3876f2d
-- name: DE_speednode_0003
-  port: 443
-  server: 159.69.94.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: DE_speednode_0004
   port: 443
   server: 193.233.75.115
@@ -280,6 +186,126 @@ proxies:
   password: None
   port: 443
   server: 193.233.75.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0009
+  port: 9002
+  server: 158.173.154.2
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0012
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_11|2.6MB/s
+  network: ws
+  port: 443
+  server: 66.151.43.131
+  servername: xinlove.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 62b94836-6a13-433f-958c-f40362e9c272
+  ws-opts:
+    headers:
+      Host: xinlove.pages.dev
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; de-DE) AppleWebKit/534.17
+        (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_12|3.3MB/s
+  network: ws
+  port: 443
+  server: snowflake.com
+  servername: wallweb-4ez.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  ws-opts:
+    headers:
+      Host: wallweb-4ez.pages.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G610M Build/NRD90M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: edge
+  name: 🇩🇪DE_13|3.3MB/s
+  network: ws
+  port: 2053
+  server: 104.26.6.109
+  servername: pilot4f8f.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: pilot4f8f.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.106 Safari/537.36
+    path: /fp=chrome
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_14|4.1MB/s
+  network: ws
+  port: 443
+  server: columbia.edu
+  servername: wallweb-4ez.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  ws-opts:
+    headers:
+      Host: wallweb-4ez.pages.dev
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /
+  xudp: true
+- name: 🇩🇪DE_17|2.5MB/s
+  password: 'null'
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- client-fingerprint: unsafe
+  name: '🇩🇪 德国 | DEU #1'
+  network: ws
+  port: 2083
+  server: openai.com
+  servername: mizan.testupload.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5
+  ws-opts:
+    headers:
+      Host: mizan.testupload.ir
+    path: /ghortangooleh
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #4'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.178.184
+  type: ss
+  udp: true
+- name: DE_speednode_0003
+  port: 443
+  server: 159.69.94.125
   skip-cert-verify: true
   tls: true
   type: http

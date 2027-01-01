@@ -117,47 +117,77 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
+- alterId: 0
+  cipher: auto
   name: 🇫🇷 法国 | FRA
-  port: 36699
-  protocol: udp
-  server: 163.172.117.163
+  port: 1270
+  server: 38.109.228.106
+  servername: xmfhlpy.com
   skip-cert-verify: true
-  type: hysteria
-  up: 11
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: '🇫🇷 法国 | FRA #1'
+  encryption: none
+  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
+  name: 🇫🇷FR_2|1.1MB/s
   network: xhttp
-  port: 8443
-  server: drdrqex.omegagr.online
-  servername: drdrqex.omegagr.online
+  port: 443
+  server: ipv44.zedmodeonfu.cyou
+  servername: api.starlink.com
   tls: true
   type: vless
   udp: true
-  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
   xhttp-opts:
-    host: drdrqex.omegagr.online
-    mode: stream-up
-    path: /orbit/23eeb53b95f6d87647c427f667c60530
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇫🇷 法国 | FRA 3
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
+    host: janice.global.ssl.fastly.net
+    mode: packet-up
+    path: /TELEGRAM--MiTiVPN--MiTiVPN--MiTiVPN--JOIN--MiTiVPN--MiTiVPN-CHANNEL--MiTiVPN=2048
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | FRA 2
+  port: 1270
+  server: 79.127.134.243
+  servername: xmfhlpy.com
   skip-cert-verify: true
-  type: hysteria
+  tls: true
+  type: vmess
   udp: true
-  up: 11
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇫🇷 法国 | FRA 3
+  password: dongtaiwang.com
+  port: 55001
+  server: ip5.934618.xyz
+  skip-cert-verify: true
+  sni: ip5.934618.xyz
+  type: anytls
+- cipher: aes-256-gcm
+  name: '🇫🇷 法国 | FRA #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.134.243
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: '🇫🇷 法国 | FRA #1'
+  network: tcp
+  port: 1270
+  server: 38.109.228.106
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇫🇷 法国 | FRA #2'
+  network: tcp
+  port: 1270
+  server: 79.127.134.243
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: FR_speednode_0016
   port: 23856
   server: 51.159.225.196
@@ -182,13 +212,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: FR_speednode_0019
-  port: 19362
-  server: 51.159.225.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: FR_speednode_0020
   port: 443
   server: 82.66.235.221
