@@ -1,19 +1,21 @@
 proxies:
-- client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #4'
-  network: ws
-  port: 7443
-  server: 201.24.113.15
-  servername: rockdash113.argonaft2.online
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: '🇧🇷 巴西 | BRA #6'
+  network: xhttp
+  port: 443
+  server: 18.239.83.186
+  servername: uk.marzex-special.sbs
   tls: true
   type: vless
   udp: true
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  ws-opts:
-    headers:
-      Host: rockdash113.argonaft2.online
-    path: /api
-- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #2'
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
   port: 4443
   server: 57.129.131.200
   tls: false
@@ -59,7 +61,19 @@ proxies:
   name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 172.99.190.64
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 38.114.120.191
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
   type: ss
 - cipher: aes-256-gcm
   name: 🇬🇧[www.v2nodes.com] ss-GB-1615...
@@ -68,169 +82,43 @@ proxies:
   server: 142.202.51.22
   type: ss
 - alpn:
-  - h3
+  - http/1.1
   client-fingerprint: chrome
   encryption: none
-  name: 🇬🇧GB_1|1.1MB/s
-  network: xhttp
+  name: 🇬🇧GB_1|1.2MB/s
+  network: ws
   port: 443
-  server: 18.239.83.176
-  servername: uk.marzex-special.sbs
+  server: www.speedtest.net
+  servername: viip.abbaas.net
   tls: true
   type: vless
   udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
+  uuid: 741d7d35-e349-4760-9f80-a54de667fe14
+  ws-opts:
+    headers:
+      Host: viip.abbaas.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.67 Safari/537.36
+    path: /ed
   xudp: true
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇬🇧GB_2|1.4MB/s
-  network: xhttp
-  port: 443
-  server: 18.239.83.5
-  servername: uk.marzex-special.sbs
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧GB_2|2.0MB/s
+  network: tcp
+  port: 1270
+  server: 136.176.68.252
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #1'
-  network: xhttp
+- name: 🇬🇧GB_3|2.7MB/s
+  password: cd1b0ae0-4010-11ee-953a-f23c9164ca5d
   port: 443
-  server: 18.239.83.168
-  servername: uk.marzex-special.sbs
+  server: 4152686e-t9zts0-t9x9zr-1lkt0.uk.oshuawei.com
+  skip-cert-verify: true
   tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #2'
-  network: xhttp
-  port: 443
-  server: 18.239.83.214
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #3'
-  network: xhttp
-  port: 443
-  server: 18.239.83.225
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #5'
-  network: xhttp
-  port: 443
-  server: 18.239.83.57
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #6'
-  network: xhttp
-  port: 443
-  server: 18.239.83.186
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #7'
-  network: xhttp
-  port: 443
-  server: 18.239.83.88
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
-- client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #8'
-  network: xhttp
-  port: 443
-  server: 18.239.83.153
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    path: /
-- cipher: 2022-blake3-aes-128-gcm
-  name: '🇬🇧 英国 | GBR #9'
-  password: bKIHb0CgTGgMgRsBOqI02w==
-  port: 8443
-  server: 91.110.234.25
-  type: ss
-  udp: true
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #10'
-  network: xhttp
-  port: 443
-  server: 18.239.83.102
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
+  type: http
+  username: cd1b0ae0-4010-11ee-953a-f23c9164ca5d

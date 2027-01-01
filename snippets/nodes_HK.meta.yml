@@ -2,7 +2,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇭🇰[www.v2nodes.com] vless-HK-1... #2'
+  name: '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
   network: ws
   port: 443
   server: tool.toolfable.com
@@ -20,19 +20,3 @@ proxies:
   port: 19999
   server: 151.247.44.9
   type: ss
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇭🇰HK_1|1.0MB/s
-  network: xhttp
-  port: 8443
-  server: api24-normal-alisg.tiktokv.com
-  servername: hktk.210z.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d0e8e53-6999-4752-ac21-c0c54ff5bc09
-  xhttp-opts:
-    host: hktk.210z.dev
-    mode: auto
-    path: /tiktok
-  xudp: true
