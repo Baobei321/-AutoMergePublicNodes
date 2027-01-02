@@ -59,16 +59,9 @@ proxies:
   port: 19999
   server: 142.202.51.22
   type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧GB_2|2.0MB/s
-  network: tcp
-  port: 1270
-  server: 136.176.68.252
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+- cipher: aes-256-gcm
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.221
+  type: ss
